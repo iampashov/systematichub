@@ -1,0 +1,43 @@
+{
+ "id": "/",
+ "name": "Systematic Hub",
+ "short_name": "Systematic Hub",
+ "description": "Exchanges, trainings, volunteering, jobs, articles and videos for young people in Europe.",
+ "start_url": "/",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#F3F5FA",
+ "theme_color": "#16243F",
+ "icons": [
+  {
+   "src": "/img/app/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/img/app/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/img/app/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Feed",
+   "url": "/feed"
+  },
+  {
+   "name": "Articles",
+   "url": "/articles"
+  },
+  {
+   "name": "Videos",
+   "url": "/videos"
+  }
+ ]
+}
