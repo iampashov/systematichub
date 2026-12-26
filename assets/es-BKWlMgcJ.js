@@ -13,7 +13,7 @@ var e=`@@ privacy
 Systematic Hub (systematichub.eu) es responsable de los datos personales descritos aquí. Los datos del operador están en el [aviso legal](/legal). Para cualquier cosa sobre tus datos, escribe a [info@systematichub.eu](mailto:info@systematichub.eu).
 
 ## Qué guardamos y por qué
-**Cuando creas una cuenta.** Tu nombre, tu dirección de correo, tu país, el tipo de cuenta (organización, trabajador juvenil o busco oportunidades), el nombre de la organización si das uno, y la fecha y la versión de las condiciones que aceptaste. Tu contraseña se guarda solo de forma cifrada (hash) y nadie puede leerla. Necesitamos esto para darte una cuenta. Base legal: el contrato contigo (artículo 6(1)(b) del RGPD).
+**Cuando creas una cuenta.** Tu nombre, tu dirección de correo, tu país, tu ciudad si la indicas, el tipo de cuenta (organización, trabajador juvenil o busco oportunidades), el nombre de la organización si das uno, y la fecha y la versión de las condiciones que aceptaste. Tu contraseña se guarda solo de forma cifrada (hash) y nadie puede leerla. Necesitamos esto para darte una cuenta. Base legal: el contrato contigo (artículo 6(1)(b) del RGPD).
 
 **Lo que añades a tu cuenta.** Tareas, notas, entradas de calendario, elementos guardados, búsquedas guardadas, proyectos, oportunidades, mensajes, tu perfil público de formador u organización, imágenes y archivos. Las notas, las tareas y las entradas de calendario solo las ves tú. Las oportunidades, las historias y los perfiles son públicos una vez publicados. Los mensajes los ve el remitente y el destinatario. Base legal: el contrato contigo.
 
@@ -43,7 +43,7 @@ Si añades un calendario con enlace, guardamos el enlace y leemos sus eventos. S
 - **Supabase**: base de datos, inicio de sesión y almacenamiento de archivos, en servidores de Fráncfort, Alemania.
 - **GitHub Pages**: entrega las páginas y las imágenes públicas.
 - **Google (Gmail)**: entrega los correos de nuestra cuenta, por ejemplo los de confirmación y los de restablecer contraseña.
-- **Open-Meteo**: el tiempo de la ciudad que elijas. **Photon (Komoot)**: búsqueda de lugares. **Esri**: mosaicos de mapa. **Cloudflare cdnjs**: el visor que abre archivos PDF.
+- **Open-Meteo**: el tiempo de la ciudad de tu registro o de la que elijas después. **Photon (Komoot)**: búsqueda de lugares. **Esri**: mosaicos de mapa. **Cloudflare cdnjs**: el visor que abre archivos PDF.
 - **YouTube**: vistas previas de vídeo y, tras aceptar o pulsar, el reproductor en modo privado.
 - Las imágenes de noticias, formaciones y oportunidades pueden cargarse desde el sitio web que las publicó.
 

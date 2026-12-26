@@ -13,7 +13,7 @@ var e=`@@ privacy
 Systematic Hub (systematichub.eu) ist verantwortlich für die hier beschriebenen personenbezogenen Daten. Die Angaben zum Betreiber stehen im [Impressum](/legal). Für alles zu deinen Daten schreib an [info@systematichub.eu](mailto:info@systematichub.eu).
 
 ## Was wir speichern und warum
-**Wenn du ein Konto erstellst.** Deinen Namen, deine E-Mail-Adresse, dein Land, deinen Kontotyp (Organisation, Fachkraft der Jugendarbeit oder auf der Suche nach Angeboten), den Organisationsnamen, falls du einen angibst, und Datum und Version der Nutzungsbedingungen, die du akzeptiert hast. Dein Passwort wird nur in verschlüsselter (gehashter) Form gespeichert und niemand kann es lesen. Wir brauchen das, um dir ein Konto zu geben. Rechtsgrundlage: der Vertrag mit dir (Artikel 6 Absatz 1 Buchstabe b DSGVO).
+**Wenn du ein Konto erstellst.** Deinen Namen, deine E-Mail-Adresse, dein Land, deine Stadt, falls du eine angibst, deinen Kontotyp (Organisation, Fachkraft der Jugendarbeit oder auf der Suche nach Angeboten), den Organisationsnamen, falls du einen angibst, und Datum und Version der Nutzungsbedingungen, die du akzeptiert hast. Dein Passwort wird nur in verschlüsselter (gehashter) Form gespeichert und niemand kann es lesen. Wir brauchen das, um dir ein Konto zu geben. Rechtsgrundlage: der Vertrag mit dir (Artikel 6 Absatz 1 Buchstabe b DSGVO).
 
 **Was du in deinem Konto hinzufügst.** Aufgaben, Notizen, Kalendereinträge, gespeicherte Einträge, gespeicherte Suchen, Projekte, Angebote, Nachrichten, dein öffentliches Trainer- oder Organisationsprofil, Bilder und Dateien. Notizen, Aufgaben und Kalendereinträge sind nur für dich sichtbar. Angebote, Geschichten und Profile sind öffentlich, sobald sie veröffentlicht sind. Nachrichten sind für den Absender und den Empfänger sichtbar. Rechtsgrundlage: der Vertrag mit dir.
 
@@ -43,7 +43,7 @@ Wenn du einen Kalender per Link hinzufügst, speichern wir den Link und lesen di
 - **Supabase**: Datenbank, Login und Dateispeicher, auf Servern in Frankfurt, Deutschland.
 - **GitHub Pages**: liefert die Seiten und öffentlichen Bilder aus.
 - **Google (Gmail)**: liefert unsere Konto-E-Mails, zum Beispiel die Bestätigungs- und Passwort-Reset-E-Mails.
-- **Open-Meteo**: Wetter für die Stadt, die du wählst. **Photon (Komoot)**: Suche nach Orten. **Esri**: Kartenkacheln. **Cloudflare cdnjs**: der Viewer, der PDF-Dateien öffnet.
+- **Open-Meteo**: Wetter für die Stadt aus deiner Registrierung oder die, die du später wählst. **Photon (Komoot)**: Suche nach Orten. **Esri**: Kartenkacheln. **Cloudflare cdnjs**: der Viewer, der PDF-Dateien öffnet.
 - **YouTube**: Videovorschauen und, nachdem du zustimmst oder klickst, der Videoplayer im Datenschutzmodus.
 - Bilder in Neuigkeiten, Fortbildungen und Angeboten können von der Website geladen werden, die sie veröffentlicht hat.
 

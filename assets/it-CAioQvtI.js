@@ -13,7 +13,7 @@ var e=`@@ privacy
 Systematic Hub (systematichub.eu) è responsabile dei dati personali descritti qui. I dati del gestore sono nelle [note legali](/legal). Per qualsiasi cosa riguardi i tuoi dati, scrivi a [info@systematichub.eu](mailto:info@systematichub.eu).
 
 ## Cosa conserviamo e perché
-**Quando crei un account.** Il tuo nome, indirizzo email, paese, tipo di account (organizzazione, animatore giovanile o in cerca di opportunità), il nome dell'organizzazione se lo indichi, e la data e la versione dei termini che hai accettato. La tua password è conservata solo in forma cifrata (hash) e nessuno può leggerla. Ci serve per darti un account. Base giuridica: il contratto con te (articolo 6(1)(b) GDPR).
+**Quando crei un account.** Il tuo nome, indirizzo email, paese, città se la indichi, tipo di account (organizzazione, animatore giovanile o in cerca di opportunità), il nome dell'organizzazione se lo indichi, e la data e la versione dei termini che hai accettato. La tua password è conservata solo in forma cifrata (hash) e nessuno può leggerla. Ci serve per darti un account. Base giuridica: il contratto con te (articolo 6(1)(b) GDPR).
 
 **Cosa aggiungi nel tuo account.** Attività, note, voci del calendario, elementi salvati, ricerche salvate, progetti, opportunità, messaggi, il tuo profilo pubblico di formatore o di organizzazione, immagini e file. Note, attività e voci del calendario sono visibili solo a te. Opportunità, testimonianze e profili sono pubblici una volta pubblicati. I messaggi sono visibili al mittente e al destinatario. Base giuridica: il contratto con te.
 
@@ -43,7 +43,7 @@ Se aggiungi un calendario tramite link, conserviamo il link e leggiamo gli event
 - **Supabase**: database, accesso e archiviazione dei file, su server a Francoforte, in Germania.
 - **GitHub Pages**: distribuisce le pagine e le immagini pubbliche.
 - **Google (Gmail)**: recapita le email relative al tuo account, per esempio quelle di conferma e di reimpostazione della password.
-- **Open-Meteo**: meteo per la città che scegli. **Photon (Komoot)**: ricerca di luoghi. **Esri**: tasselli delle mappe. **Cloudflare cdnjs**: il visualizzatore che apre i file PDF.
+- **Open-Meteo**: meteo per la città della registrazione o quella che scegli dopo. **Photon (Komoot)**: ricerca di luoghi. **Esri**: tasselli delle mappe. **Cloudflare cdnjs**: il visualizzatore che apre i file PDF.
 - **YouTube**: anteprime dei video e, dopo il tuo consenso o un tuo clic, il lettore video in modalità privacy.
 - Le immagini di notizie, formazioni e opportunità possono essere caricate dal sito che le ha pubblicate.
 

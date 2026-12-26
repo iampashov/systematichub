@@ -13,7 +13,7 @@ var e=`@@ privacy
 Systematic Hub (systematichub.eu) est responsable des données personnelles décrites ici. Les détails sur l'exploitant se trouvent dans la [mention légale](/legal). Pour toute question sur tes données, écris à [info@systematichub.eu](mailto:info@systematichub.eu).
 
 ## Ce que nous stockons et pourquoi
-**Quand tu crées un compte.** Ton nom, ton adresse e-mail, ton pays, ton type de compte (organisation, animateur de jeunesse ou je cherche des opportunités), le nom de l'organisation si tu en donnes un, et la date et la version des conditions que tu as acceptées. Ton mot de passe est stocké uniquement sous forme chiffrée (hachée) et personne ne peut le lire. Nous en avons besoin pour te donner un compte. Base légale : le contrat avec toi (article 6, paragraphe 1, point b, du RGPD).
+**Quand tu crées un compte.** Ton nom, ton adresse e-mail, ton pays, ta ville si tu l'indiques, ton type de compte (organisation, animateur de jeunesse ou je cherche des opportunités), le nom de l'organisation si tu en donnes un, et la date et la version des conditions que tu as acceptées. Ton mot de passe est stocké uniquement sous forme chiffrée (hachée) et personne ne peut le lire. Nous en avons besoin pour te donner un compte. Base légale : le contrat avec toi (article 6, paragraphe 1, point b, du RGPD).
 
 **Ce que tu ajoutes dans ton compte.** Tâches, notes, entrées de calendrier, éléments enregistrés, recherches enregistrées, projets, annonces, messages, ton profil public de formateur ou d'organisation, images et fichiers. Les notes, tâches et entrées de calendrier sont visibles seulement par toi. Les annonces, témoignages et profils sont publics une fois publiés. Les messages sont visibles par l'expéditeur et le destinataire. Base légale : le contrat avec toi.
 
@@ -43,7 +43,7 @@ Si tu ajoutes un calendrier par lien, nous stockons le lien et lisons les évén
 - **Supabase** : base de données, connexion et stockage de fichiers, sur des serveurs à Francfort, en Allemagne.
 - **GitHub Pages** : livre les pages et les images publiques.
 - **Google (Gmail)** : livre nos e-mails de compte, par exemple les e-mails de confirmation et de réinitialisation de mot de passe.
-- **Open-Meteo** : météo pour la ville que tu choisis. **Photon (Komoot)** : recherche de lieux. **Esri** : tuiles de carte. **Cloudflare cdnjs** : la visionneuse qui ouvre les fichiers PDF.
+- **Open-Meteo** : météo pour la ville de ton inscription ou celle que tu choisis ensuite. **Photon (Komoot)** : recherche de lieux. **Esri** : tuiles de carte. **Cloudflare cdnjs** : la visionneuse qui ouvre les fichiers PDF.
 - **YouTube** : aperçus vidéo et, après ton accord ou ton clic, le lecteur vidéo en mode confidentialité.
 - Les images dans les actualités, les formations et les opportunités peuvent se charger depuis le site web qui les a publiées.
 

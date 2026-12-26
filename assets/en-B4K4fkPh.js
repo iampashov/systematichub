@@ -13,7 +13,7 @@ var e=`@@ privacy
 Systematic Hub (systematichub.eu) is responsible for the personal data described here. The details of the operator are in the [legal notice](/legal). For anything about your data, write to [info@systematichub.eu](mailto:info@systematichub.eu).
 
 ## What we store and why
-**When you create an account.** Your name, email address, country, account type (organisation, youth worker or looking for opportunities), the organisation name if you give one, and the date and version of the terms you accepted. Your password is stored only in encrypted (hashed) form and nobody can read it. We need this to give you an account. Legal basis: the contract with you (Article 6(1)(b) GDPR).
+**When you create an account.** Your name, email address, country, city if you give one, account type (organisation, youth worker or looking for opportunities), the organisation name if you give one, and the date and version of the terms you accepted. Your password is stored only in encrypted (hashed) form and nobody can read it. We need this to give you an account. Legal basis: the contract with you (Article 6(1)(b) GDPR).
 
 **What you add in your account.** Tasks, notes, calendar entries, saved items, saved searches, projects, listings, messages, your public trainer or organisation profile, pictures and files. Notes, tasks and calendar entries are visible only to you. Listings, stories and profiles are public once they are published. Messages are visible to the sender and the recipient. Legal basis: the contract with you.
 
@@ -43,7 +43,7 @@ If you add a calendar by link, we store the link and read the events from it. On
 - **Supabase**: database, login and file storage, on servers in Frankfurt, Germany.
 - **GitHub Pages**: delivers the pages and public pictures.
 - **Google (Gmail)**: delivers our account emails, for example the confirmation and password reset emails.
-- **Open-Meteo**: weather for the city you choose. **Photon (Komoot)**: search for places. **Esri**: map tiles. **Cloudflare cdnjs**: the viewer that opens PDF files.
+- **Open-Meteo**: weather for the city you registered with or choose later. **Photon (Komoot)**: search for places. **Esri**: map tiles. **Cloudflare cdnjs**: the viewer that opens PDF files.
 - **YouTube**: video previews and, after you agree or click, the video player in privacy mode.
 - Pictures in news, trainings and opportunities may load from the website that published them.
 
