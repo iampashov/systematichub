@@ -76,7 +76,7 @@ Sì. Ogni account può aggiungere un'organizzazione o un profilo di formatore pi
 
 1. Apri [Accedi](/login) e premi **Password dimenticata?**
 2. Inserisci l'indirizzo email del tuo account e premi **Invia link**.
-3. Apri il messaggio e premi il link. Funziona una sola volta e per 60 minuti.
+3. Apri il messaggio e premi il link. Funziona una sola volta e per 24 ore.
 4. Scrivi la nuova password due volte e salvala.
 
 ![La pagina per una password dimenticata](forgot.webp)
@@ -85,7 +85,7 @@ Sì. Ogni account può aggiungere un'organizzazione o un profilo di formatore pi
 Ti verrà chiesto il codice a 6 cifre dalla tua app di autenticazione prima che la nuova password venga salvata.
 
 ## Il link non funziona
-- I link scadono dopo 60 minuti. Chiedine uno nuovo.
+- I link scadono dopo 24 ore. Chiedine uno nuovo.
 - Se hai chiesto più volte, funziona solo il messaggio più recente.
 - Apri il link nello stesso browser in cui lo hai richiesto.
 

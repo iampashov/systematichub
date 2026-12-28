@@ -76,7 +76,7 @@ Sí. Cualquier cuenta puede añadir más adelante una organización o un perfil 
 
 1. Abre [Iniciar sesión](/login) y pulsa **¿Olvidaste la contraseña?**
 2. Escribe la dirección de correo de tu cuenta y pulsa **Enviar enlace**.
-3. Abre el mensaje y pulsa el enlace. Funciona una sola vez y durante 60 minutos.
+3. Abre el mensaje y pulsa el enlace. Funciona una sola vez y durante 24 horas.
 4. Escribe la contraseña nueva dos veces y guárdala.
 
 ![La página para una contraseña olvidada](forgot.webp)
@@ -85,7 +85,7 @@ Sí. Cualquier cuenta puede añadir más adelante una organización o un perfil 
 Te pedirá el código de 6 dígitos de tu aplicación de autenticación antes de guardar la contraseña nueva.
 
 ## El enlace no funciona
-- Los enlaces caducan a los 60 minutos. Pide uno nuevo.
+- Los enlaces caducan a los 24 horas. Pide uno nuevo.
 - Si lo has pedido varias veces, solo funciona el mensaje más reciente.
 - Abre el enlace en el mismo navegador donde lo pediste.
 

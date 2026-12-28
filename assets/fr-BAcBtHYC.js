@@ -76,7 +76,7 @@ Oui. Chaque compte peut ajouter une organisation ou un profil de formateur plus 
 
 1. Ouvre [Connexion](/login) et appuie sur **Mot de passe oublié ?**
 2. Saisis l'adresse e-mail de ton compte et appuie sur **Envoyer le lien**.
-3. Ouvre le message et appuie sur le lien. Il fonctionne une fois et pendant 60 minutes.
+3. Ouvre le message et appuie sur le lien. Il fonctionne une fois et pendant 24 heures.
 4. Tape le nouveau mot de passe deux fois et enregistre-le.
 
 ![La page pour un mot de passe oublié](forgot.webp)
@@ -85,7 +85,7 @@ Oui. Chaque compte peut ajouter une organisation ou un profil de formateur plus 
 On te demandera le code à 6 chiffres de ton application d'authentification avant d'enregistrer le nouveau mot de passe.
 
 ## Le lien ne fonctionne pas
-- Les liens expirent après 60 minutes. Demande-en un nouveau.
+- Les liens expirent après 24 heures. Demande-en un nouveau.
 - Si tu as demandé plusieurs fois, seul le message le plus récent fonctionne.
 - Ouvre le lien dans le même navigateur où tu l'as demandé.
 

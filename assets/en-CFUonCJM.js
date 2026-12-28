@@ -76,7 +76,7 @@ Yes. Every account can add an organisation or a trainer profile later from the d
 
 1. Open [Log in](/login) and press **Forgotten password?**
 2. Enter the email address of your account and press **Send link**.
-3. Open the message and press the link. It works once and for 60 minutes.
+3. Open the message and press the link. It works once and for 24 hours.
 4. Type the new password twice and save it.
 
 ![The page for a forgotten password](forgot.webp)
@@ -85,7 +85,7 @@ Yes. Every account can add an organisation or a trainer profile later from the d
 You will be asked for the 6-digit code from your authenticator app before the new password is saved.
 
 ## The link does not work
-- Links expire after 60 minutes. Ask for a new one.
+- Links expire after 24 hours. Ask for a new one.
 - If you asked several times, only the newest message works.
 - Open the link in the same browser where you asked for it.
 

@@ -76,7 +76,7 @@ Ja. Jedes Konto kann später über das Dashboard-Menü ein Organisations- oder T
 
 1. Öffne [Login](/login) und drück auf **Passwort vergessen?**
 2. Gib die E-Mail-Adresse deines Kontos ein und drück auf **Link senden**.
-3. Öffne die Nachricht und drück auf den Link. Er funktioniert einmal und für 60 Minuten.
+3. Öffne die Nachricht und drück auf den Link. Er funktioniert einmal und für 24 Stunden.
 4. Tipp das neue Passwort zweimal ein und speichere es.
 
 ![Die Seite für ein vergessenes Passwort](forgot.webp)
@@ -85,7 +85,7 @@ Ja. Jedes Konto kann später über das Dashboard-Menü ein Organisations- oder T
 Du wirst nach dem 6-stelligen Code aus deiner Authenticator-App gefragt, bevor das neue Passwort gespeichert wird.
 
 ## Der Link funktioniert nicht
-- Links laufen nach 60 Minuten ab. Fordere einen neuen an.
+- Links laufen nach 24 Stunden ab. Fordere einen neuen an.
 - Wenn du mehrmals angefragt hast, funktioniert nur die neueste Nachricht.
 - Öffne den Link im selben Browser, in dem du ihn angefragt hast.
 
